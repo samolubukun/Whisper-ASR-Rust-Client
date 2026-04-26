@@ -1,4 +1,4 @@
-# Whisper ASR Client
+# Whisper ASR Rust Client
 
 A React + TypeScript + Vite dashboard to interact with the [Whisper ASR Rust Server](https://github.com/samolubukun/Whisper-ASR-Rust-Server) in real-time.
 
